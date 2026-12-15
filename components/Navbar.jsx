@@ -1,7 +1,7 @@
 export function NavBar(){
     return(
         <header id="header">
-         <h1>Bryan Hinahon</h1>
+         <h1 className="dev-name">Bryan Hinahon</h1>
         <nav className="nav-bar">
             <a href="#">About</a>
             <a href="#">Toolkit</a>
