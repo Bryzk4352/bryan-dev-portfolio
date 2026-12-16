@@ -1,6 +1,11 @@
 import { NavBar } from '/components/Navbar.jsx';
-export default function App(){
-return (
-    <NavBar/>
-)
+import { HeroSection } from './pages/Hero.jsx';
+export default function App() {
+    return (
+        <>
+
+            <NavBar />
+            <HeroSection />
+        </>
+    )
 }
