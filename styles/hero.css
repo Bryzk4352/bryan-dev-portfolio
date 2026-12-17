@@ -35,8 +35,13 @@
 }
 
 .hero-paragraph {
-    max-width: 400px;
-    line-height: 1.5;
+    font-family: 'Geist', sans-serif;
+    font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+    font-weight: 400;
+    line-height: 1.8;
+    letter-spacing: -0.015em;
+    color: #6B6878;
+    max-width: 440px;
 }
 
 .profile {
@@ -128,5 +133,11 @@
 
     .profile {
         width: min(75vw, 260px);
+    }
+}
+
+@media (max-width: 480px) {
+    #hero {
+        padding-top: 150px;
     }
 }
